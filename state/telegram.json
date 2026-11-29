@@ -106,6 +106,27 @@
       "topic": "বিমানের ইতিহাস: রাইট ভাইদের প্রথম উড়ান থেকে আজ",
       "dir": "/home/runner/work/autovid/autovid/out/2026-11-25-বিমানের-ইতিহাস-রাইট-ভাইদের-প্রথম-উড়ান-থ",
       "video_file_id": "BAACAgUAAxkDAAOTawbrsK6jMPk_KdN2Uw2WnJHXb7kAAp8hAAKjbjhUSuEnPNRfb4I9BA"
+    },
+    "168": {
+      "title": "পাসওয়ার্ড হ্যাশ কী এবং কেন এটি সরাসরি সেভ করা হয় না?",
+      "description": "পাসওয়ার্ড হ্যাশিং এবং সল্টিং প্রক্রিয়ার মাধ্যমে কীভাবে আপনার অ্যাকাউন্ট সুরক্ষিত থাকে তা জানুন। ডাটাবেস হ্যাক হলেও কেন হ্যাকাররা মূল পাসওয়ার্ড পায় না তার সহজ ব্যাখ্যা।\n\n#CyberSecurity #PasswordHashing #TechBengali #DataProtection #Shorts\n\nএই ভিডিও এআই দিয়ে তৈরি।\n\nSources:\n- Cloudflare: What is Hashing? https://www.cloudflare.com/learning/access-management/what-is-hashing/\n- OWASP: Password Storage Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html\n- NIST: Hashing https://csrc.nist.gov/glossary/term/hashing",
+      "tags": [
+        "Password Hashing",
+        "Cyber Security Bengali",
+        "Password Salting",
+        "Data Privacy",
+        "Bcrypt",
+        "Argon2",
+        "পাসওয়ার্ড হ্যাশ",
+        "সাইবার নিরাপত্তা",
+        "Programming Concepts",
+        "Tech Education",
+        "Software Development",
+        "Information Security"
+      ],
+      "topic": "পাসওয়ার্ড হ্যাশ কী এবং কেন পাসওয়ার্ড সরাসরি জমানো হয় না",
+      "dir": "/home/runner/work/autovid/autovid/out/2026-11-29-পাসওয়ার্ড-হ্যাশ-কী-এবং-কেন-পাসওয়ার্ড-স",
+      "video_file_id": "BAACAgUAAxkDAAOoawwkVc038izfCuXatR0voQ_6xe8AAq4rAALkLGBUhLaqiOJqv789BA"
     }
   },
   "uploaded": {
